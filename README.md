@@ -10,8 +10,8 @@ I am a software development student. I'm interested in how to create simple soft
 - Coat of arms game where you can test your knowledge on Finnish coat of arms
 
 On my to-be-developed list:
+- An embedded system + app for a coffee machine that starts the coffeemaker when the user wakes up in the morning (TBA)
 - A speech-to-text tool for people with Tourette’s that filters out tic words and vocalizations from transcripts and produces machine-readable output
-- An embedded system + app for a coffee machine that starts the coffeemaker when the user wakes up in the morning
 - Emo inspired app where you can post vague, emotional lyrics for others to see and comment on others' lyrics
 - Calendar app where you can save your friends' birthdays so you will never forget those again
 - An extension of the Coat of arms game where you can test your knowledge on Finnish fish, Finnish designers and other Wikipedia-based information
